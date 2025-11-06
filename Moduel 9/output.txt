@@ -1,0 +1,5 @@
+Distence fo 1 : 0
+Distence fo 2 : 3
+Distence fo 3 : 2
+Distence fo 4 : 4
+Distence fo 5 : 5

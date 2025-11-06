@@ -1,0 +1,1 @@
+{"name":"Local: reverse","url":"f:\\Programing\\Algorithms\\Practice 1\\reverse.cpp","tests":[{"id":1691764498253,"input":"4 \n4\n1 2\n4 3\n3 2\n2 4","output":"4 3 2 1"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"f:\\Programing\\Algorithms\\Practice 1\\reverse.cpp","group":"local","local":true}

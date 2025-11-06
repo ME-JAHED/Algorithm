@@ -1,0 +1,1 @@
+{"name":"Local: sort_edges","url":"f:\\Programing\\Algorithms\\Mid-exam\\sort_edges.cpp","tests":[{"id":1693209375084,"input":"6\n3 4\n3 2\n3 5\n1 2\n1 4\n1 5","output":"1 2\n1 4\n1 5\n3 2\n3 4\n3 5"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"f:\\Programing\\Algorithms\\Mid-exam\\sort_edges.cpp","group":"local","local":true}

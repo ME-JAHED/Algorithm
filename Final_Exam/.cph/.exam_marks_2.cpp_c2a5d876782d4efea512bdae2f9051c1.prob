@@ -1,0 +1,1 @@
+{"name":"Local: exam_marks_2","url":"f:\\Programing\\Algorithms\\Final_Exam\\exam_marks_2.cpp","tests":[{"id":1695218025285,"input":"3\n5 1000\n1 2 3 4 5\n5 999\n2 3 4 5 6\n2 900\n30 40","output":"YES\nNO\nYES"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"f:\\Programing\\Algorithms\\Final_Exam\\exam_marks_2.cpp","group":"local","local":true}

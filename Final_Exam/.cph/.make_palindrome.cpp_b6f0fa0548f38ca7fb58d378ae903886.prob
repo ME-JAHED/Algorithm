@@ -1,0 +1,1 @@
+{"name":"Local: make_palindrome","url":"f:\\Programing\\Algorithms\\Final_Exam\\make_palindrome.cpp","tests":[{"id":1695223397618,"input":"5\nmadam\nmcadam\nmadcam\nmcaedam\nmacdarm","output":"0\n1\n1\n2\n2"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"f:\\Programing\\Algorithms\\Final_Exam\\make_palindrome.cpp","group":"local","local":true}
